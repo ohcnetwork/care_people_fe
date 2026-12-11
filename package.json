@@ -54,7 +54,7 @@
     "sonner": "^2.0.3",
     "tailwind-merge": "^3.2.0",
     "typescript": "~5.8.3",
-    "typescript-eslint": "^8.29.1",
+    "typescript-eslint": "^8.75.0",
     "vaul": "^1.1.2",
     "vite": "^6.2.6",
     "zod": "^3.24.2"
